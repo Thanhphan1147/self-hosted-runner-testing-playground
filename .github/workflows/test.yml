@@ -1,0 +1,12 @@
+name: Test
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: [self-hosted, garm]
+    steps:
+      - name: Echo testing
+        run: echo testing!
